@@ -1,0 +1,9 @@
+requests
+python-dotenv
+isodate
+mako
+unicorn
+h11
+markdown
+backoff
+emoji
